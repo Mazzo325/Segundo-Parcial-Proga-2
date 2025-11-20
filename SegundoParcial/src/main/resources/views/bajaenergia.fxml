@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.BajaEnergiaController" prefWidth="460" prefHeight="320">
+    <children>
+        <ListView fx:id="listViewBaja" layoutX="14" layoutY="14" prefWidth="430" prefHeight="230"/>
+        <Button text="Guardar CSV" layoutX="60" layoutY="260" onAction="#guardarCSV"/>
+        <Button text="Cerrar" layoutX="260" layoutY="260" onAction="#cerrar"/>
+    </children>
+</AnchorPane>

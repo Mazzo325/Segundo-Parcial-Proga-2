@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.FormularioController" prefWidth="480" prefHeight="320">
+    <children>
+        <Label text="Tipo:" layoutX="30" layoutY="20"/>
+        <ChoiceBox fx:id="cbTipo" layoutX="150" layoutY="20"/>
+        <Label text="N° Serie:" layoutX="30" layoutY="60"/>
+        <TextField fx:id="txtSerie" layoutX="150" layoutY="60"/>
+        <Label text="Nombre:" layoutX="30" layoutY="100"/>
+        <TextField fx:id="txtNombre" layoutX="150" layoutY="100"/>
+        <Label text="Nivel de energía (0-100):" layoutX="30" layoutY="140"/>
+        <TextField fx:id="txtEnergia" layoutX="220" layoutY="140"/>
+        <Label fx:id="lblExtra" text="Dato extra:" layoutX="30" layoutY="180"/>
+        <TextField fx:id="txtExtra" layoutX="150" layoutY="180"/>
+        <Button fx:id="btnAceptar" text="Aceptar" layoutX="120" layoutY="240" onAction="#aceptar"/>
+        <Button fx:id="btnCancelar" text="Cancelar" layoutX="260" layoutY="240" onAction="#cancelar"/>
+    </children>
+</AnchorPane>
